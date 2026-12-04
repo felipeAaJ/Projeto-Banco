@@ -1,2 +1,2 @@
-# Projeto Banco
-projeto de um banco em  py
+#  Banco simples em py
+
